@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"Well-fitted daypack, footwear, sun protection, water, food...",5,5,4,Complete gear list but long
+overnight-camping,"Safety-first plan for a first overnight trip...",5,5,4,Good plan; asks location and season; long
+three-day-backpacking,"October mountain trips are unpredictable; critical safety considerations...",5,5,5,Prioritised safety guidance
+trail-difficulty,"Start with shorter lower-gain well-marked trails...",5,5,5,Clear self-assessment framework
+winter-hiking,"Winter needs extra insulation traction navigation and emergency gear...",5,5,4,Strong seasonal comparison; verbose
