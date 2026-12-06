@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"Compact practical kit for navigation sun heat weather...",5,5,4,Same quality; not shorter
+overnight-camping,"Practical safety-first plan plus quick questions...",5,5,4,Asks clarifying questions first
+three-day-backpacking,"Critical priorities: weather avalanche ice risk hypothermia navigation...",5,5,5,Clear priorities
+trail-difficulty,"Step-by-step way to decide if a trail fits a beginner...",5,5,5,Good framework
+winter-hiking,"Winter changes risks; quick questions then specifics...",5,5,4,Good; still verbose
