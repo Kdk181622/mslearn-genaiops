@@ -1,0 +1,6 @@
+test_prompt,agent_response_excerpt,intent_resolution,relevance,groundedness,comments
+day-hike-gear,"Clothing: moisture-wicking shirt and hiking pants...",4,5,4,Good list; less nuance (gpt-4.1-mini)
+overnight-camping,"Preparation is key; assess fitness and experience...",4,5,4,Solid; no clarifying questions
+three-day-backpacking,"Most critical safety considerations: weather preparedness...",4,5,4,Covers essentials; less depth
+trail-difficulty,"Select a trail that matches your current fitness...",5,5,4,Clear and practical
+winter-hiking,"Focused list of additional gear and precautions...",4,5,4,Concise and adequate

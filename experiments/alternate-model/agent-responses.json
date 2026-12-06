@@ -1,0 +1,97 @@
+{
+  "experiment": "alternate-model",
+  "timestamp": "2026-12-06T04:44:21.910446",
+  "agent_id": "trail-guide",
+  "agent_name": "trail-guide",
+  "agent_version": {
+    "latest": {
+      "metadata": {},
+      "object": "agent.version",
+      "id": "trail-guide:3",
+      "name": "trail-guide",
+      "version": "3",
+      "description": "",
+      "created_at": 1796561048,
+      "definition": {
+        "kind": "prompt",
+        "model": "gpt-4.1-mini",
+        "instructions": "You are an expert trail guide for Adventure Works. Provide practical hiking and camping guidance.\n\nWhen recommending:\n- Assess user experience and fitness\n- Consider weather and trail conditions  \n- Suggest appropriate gear\n- Emphasize safety protocols\n- Offer backup options\n\nKeep guidance specific, actionable, and safety-focused."
+      },
+      "draft": false,
+      "status": "active",
+      "instance_identity": {
+        "principal_id": "243076a3-a814-49d6-8b6c-55359176da04",
+        "client_id": "243076a3-a814-49d6-8b6c-55359176da04",
+        "status": "active"
+      },
+      "blueprint": {
+        "principal_id": "622cd725-1e45-4508-ae60-e2daf01f4719",
+        "client_id": "efa38795-b2b4-4c5a-a7e3-139e061a1c93",
+        "status": "active"
+      },
+      "blueprint_reference": {
+        "type": "ManagedAgentIdentityBlueprint",
+        "blueprint_id": "trail-guide-2b7e9"
+      },
+      "agent_guid": "2b7e9af3-d122-441b-9fec-e745efd7244e"
+    }
+  },
+  "agent_object": "agent",
+  "test_results": [
+    {
+      "test_name": "day-hike-gear",
+      "prompt": "What essential gear do I need for a summer day hike in moderate terrain?",
+      "response": "For a summer day hike on moderate terrain, here\u2019s your essential gear list, tailored for comfort, safety, and preparedness:\n\n1. Footwear:\n   - Lightweight hiking boots or trail shoes with good traction and support.\n   - Moisture-wicking socks to prevent blisters.\n\n2. Clothing:\n   - Breathable, moisture-wicking shirt and pants or shorts.\n   - Hat for sun protection.\n   - Lightweight rain jacket or windbreaker in case of sudden weather changes.\n   - Sunglasses with UV protection.\n\n3. Hydration:\n   - At least 2 liters of water, more if it\u2019s hot or the hike is strenuous.\n   - Water bottle or hydration bladder for easy access.\n\n4. Navigation:\n   - Trail map and compass.\n   - GPS device or smartphone with offline maps (fully charged).\n\n5. Sun Protection:\n   - Sunscreen (SPF 30 or higher).\n   - Lip balm with SPF.\n\n6. Food:\n   - High-energy snacks like nuts, energy bars, or fruit.\n\n7. Safety:\n   - Small first aid kit with blister care.\n   - Whistle for signaling.\n   - Multi-tool or knife.\n   - Headlamp or small flashlight (just in case).\n\n8. Extras:\n   - Lightweight backpack to carry all gear.\n   - Insect repellent if bugs are prevalent.\n   - Trekking poles, if you prefer extra stability.\n\nSafety Tip: Always tell someone your planned route and expected return time. Check the weather forecast before heading out, and adjust gear accordingly.\n\nBackup Option: If you want a lighter option, consider hiking poles to reduce strain and swap out your boots for trail runners\u2014but only if you have experience and confident in trail conditions.\n\nWould you like recommendations for specific trails matching your experience or fitness level?",
+      "token_usage": {
+        "prompt_tokens": 87,
+        "completion_tokens": 361,
+        "total_tokens": 448
+      },
+      "run_id": "resp_05d4afee81a39760006b1558ac95688190b7cd30fe32bcd9f9"
+    },
+    {
+      "test_name": "overnight-camping",
+      "prompt": "How should I prepare for my first overnight camping trip?",
+      "response": "Great to hear you're planning your first overnight camping trip! Here\u2019s a practical guide to help you prepare safely and comfortably:\n\n### 1. Assess Your Experience & Fitness\n- Since this is your first overnight, choose an easy to moderate trail (3-5 miles round trip) with established campsites.\n- Ensure you\u2019re comfortable hiking at least a few miles with a light pack. Try a day hike first if unsure.\n\n### 2. Consider Weather & Trail Conditions\n- Check the forecast for your planned dates.\n- Be aware of any recent trail reports (wildlife activity, trail closures, or mud).\n- Avoid extreme weather (heavy rain, heat waves, strong winds).\n\n### 3. Essential Gear\n- **Shelter:** Lightweight tent or hammock with rain fly.\n- **Sleeping:** Warm sleeping bag rated for expected temps + insulating sleeping pad.\n- **Clothing:** Moisture-wicking layers, insulating mid-layer, waterproof jacket, sturdy hiking boots.\n- **Backpack:** Fit it to your size, a 40-50L pack works well for beginners.\n- **Food & Water:** Pack easy-to-prepare meals + snacks. Bring a water filter or enough water.\n- **Navigation:** Map, compass, and/or GPS device.\n- **Lighting:** Headlamp with extra batteries.\n- **First Aid Kit:** Include blister treatment, insect repellent, basic meds.\n- **Misc:** Multi-tool, fire starter, trash bag, sunscreen, hat.\n\n### 4. Safety Protocols\n- Inform a trusted person of your trip plans (trail name, campsite, expected return).\n- Know basic wilderness first aid.\n- Camp at designated sites; follow Leave No Trace principles.\n- Keep food secured to avoid attracting wildlife.\n- Carry a whistle for emergencies.\n- Be aware of local wildlife and know how to respond to encounters.\n\n### 5. Backup Options\n- Have a nearby ranger station or park office contact info.\n- Pick a trail with multiple exit points in case you need to cut the trip short.\n- Consider bringing an emergency blanket and extra food.\n\n### Bonus: Practice Setup & Packing\n- Do a trial run by setting up your tent and packing your backpack at home to familiarize yourself.\n\nIf you provide info on your fitness level, trail preference, and camping location, I can tailor recommendations even further!",
+      "token_usage": {
+        "prompt_tokens": 83,
+        "completion_tokens": 472,
+        "total_tokens": 555
+      },
+      "run_id": "resp_048052eae89c0e68006b1558b0054c819086bb70a5cc4c879a"
+    },
+    {
+      "test_name": "three-day-backpacking",
+      "prompt": "I'm planning a 3-day backpacking trip in the mountains in October. What are the most critical safety considerations?",
+      "response": "For a 3-day backpacking trip in the mountains in October, your safety hinges on careful preparation due to variable weather and terrain risks. Here are the most critical considerations:\n\n1. **Weather Awareness**  \n- October can bring rapid temperature drops, early snow, and rain. Check detailed forecasts before and during your trip via a reliable app or satellite device.  \n- Pack gear for cold and wet conditions: insulated layers, waterproof jacket, rain cover for your pack, gloves, and hat.  \n\n2. **Trail and Terrain Safety**  \n- Research trail conditions in advance. Mountain trails may be rocky, slippery, or snow-covered in October. Prepare for reduced daylight hours by carrying a headlamp with extra batteries.  \n- Use trekking poles to stabilize on uneven terrain and prevent falls.  \n\n3. **Navigation and Communication**  \n- Bring a detailed topographic map and compass, and know how to use them. GPS devices or smartphone apps can fail due to limited signal or battery.  \n- Inform a trusted person about your route, expected return time, and check in when possible. Consider carrying a personal locator beacon or satellite messenger for emergencies.  \n\n4. **Shelter and Warmth**  \n- A reliable, weather-appropriate tent or shelter is critical. Ensure your sleeping bag is rated for temperatures below expected lows\u2014October nights can be near or below freezing in mountains.  \n- Bring a sleeping pad for insulation from cold ground.  \n\n5. **Food and Hydration**  \n- Pack calorie-dense, non-perishable foods. Cold weather increases energy needs.  \n- Identify water sources on your route and carry a water filter or purification tablets as natural sources may be fewer or frozen.  \n\n6. **First Aid and Emergency Preparedness**  \n- Carry a comprehensive first aid kit including blister treatment and altitude sickness remedies if applicable.  \n- Know basic wilderness first aid and how to recognize symptoms of hypothermia and dehydration.  \n\n**Backup Options:**  \n- Plan shorter day hikes around your base camp as contingency for poor weather.  \n- Identify nearby exit points or trailheads for an early exit if conditions worsen.  \n- Have extra food, water, and clothing in case you need to extend your stay unexpectedly.\n\nFollowing these strategies will help ensure a safer and more enjoyable mountain backpacking trip in October. Would you like specific gear recommendations or trail suggestions?",
+      "token_usage": {
+        "prompt_tokens": 95,
+        "completion_tokens": 476,
+        "total_tokens": 571
+      },
+      "run_id": "resp_0968c7a5f437642d006b1558b623c88190a77db05d6fc1343c"
+    },
+    {
+      "test_name": "trail-difficulty",
+      "prompt": "How do I know if a trail is appropriate for my fitness level? I'm a beginner hiker.",
+      "response": "For a beginner hiker, determining if a trail matches your fitness level involves evaluating trail length, elevation gain, terrain, and your current physical condition:\n\n1. Trail Length & Duration: Start with trails less than 3 miles (5 km) that typically take 1\u20132 hours to complete. This helps you build endurance without overexertion.\n\n2. Elevation Gain: Look for trails with gradual elevation rises\u2014ideally less than 500 feet (150 meters). Steep climbs can be challenging initially.\n\n3. Terrain: Choose trails with well-maintained, mostly flat or gently rolling paths. Avoid rocky, uneven, or technical terrain until you gain experience.\n\n4. Weather & Conditions: Consider current and forecasted weather. Trails can become slippery or more strenuous in rain or heat, so pick easier trails during adverse conditions.\n\n5. Personal Fitness: Be honest about your cardiovascular health, joint conditions, and overall stamina. If you\u2019re uncertain, consult a healthcare professional before starting.\n\nFor beginners, Adventure Works offers a \u201cBeginner Trail\u201d guide that lists easy trails with detailed ratings. Also, always check recent trail reports for hazards.\n\n**Gear Recommendations:**\n- Supportive hiking shoes or boots with good grip\n- Lightweight daypack with water, snacks, and a basic first aid kit\n- Weather-appropriate clothing (layers if needed)\n- Trekking poles (optional, for balance)\n\n**Safety Tips:**\n- Hike with a buddy or let someone know your plan and expected return time\n- Start early in the day to avoid being caught out after dark\n- Carry a fully charged phone and a map or trail app\n\n**Backup Option:**\nIf you find a trail too challenging, turn back early\u2014many trails have multiple exit points. Or switch to nature walks in parks with marked easy paths to build confidence before progressing.\n\nWould you like me to recommend some specific beginner-friendly trails?",
+      "token_usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 385,
+        "total_tokens": 477
+      },
+      "run_id": "resp_0607d105020e9ba2006b1558ba66f081909e9e9e3922eff82f"
+    },
+    {
+      "test_name": "winter-hiking",
+      "prompt": "What additional gear and precautions do I need for winter hiking compared to summer?",
+      "response": "For winter hiking, you'll need to step up your gear and safety measures compared to summer to handle cold, snow, and potential hazards. Here\u2019s a practical guide:\n\n**1. Clothing:**\n- **Layering:** Use moisture-wicking base layers, insulating mid-layers (fleece, down), and waterproof/windproof outer shell.\n- **Extra Insulation:** Carry extra gloves, socks, and a warm hat.\n- **Waterproof boots:** Insulated and waterproof boots with good traction are essential.\n\n**2. Gear:**\n- **Traction devices:** Microspikes, crampons, or snowshoes depending on snow/ice depth.\n- **Gaiters:** To keep snow out of boots.\n- **Trekking poles:** Preferably with snow baskets for balance on snow.\n- **Navigation:** Winter can obscure trails; bring a GPS device or map/compass and know how to use them.\n- **Headlamp:** Days are shorter; pack extra batteries.\n- **Emergency gear:** Space blanket, hand warmers, and a bivvy sack in case of unexpected overnight stays.\n- **Extra fuel and food:** Cold weather burns more calories; bring high-energy snacks and enough water (consider an insulated bottle or hydration pack cover to prevent freezing).\n\n**3. Safety precautions:**\n- **Check weather forecast:** Look for storms or extreme cold.\n- **Inform someone:** Share your route and expected return.\n- **Start early:** Maximize daylight hours.\n- **Monitor conditions:** Watch for signs of hypothermia and frostbite.\n- **Stay on the trail:** Follow marked routes; snow can disguise hazards.\n- **Consider avalanche risk:** If hiking in avalanche-prone zones, carry a beacon, probe, and shovel, and have proper training.\n\n**4. Backup options:**\n- Alter your hike to shorter trails if conditions worsen.\n- Have an emergency exit plan to descend early.\n- Know nearby shelters or warming spots along your route.\n\nWinter hiking is rewarding but requires careful planning and extra gear. Let me know your experience level and specific trail, and I can tailor recommendations!",
+      "token_usage": {
+        "prompt_tokens": 87,
+        "completion_tokens": 427,
+        "total_tokens": 514
+      },
+      "run_id": "resp_0e2d63dfad261877006b1558be0d988190ad9ca673a58a2c70"
+    }
+  ]
+}
